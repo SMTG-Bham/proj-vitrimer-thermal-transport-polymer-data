@@ -1,0 +1,15 @@
+# On restart the binary retains step and velocities. Each new fix starts a new segment.
+fix integrate all nve
+fix swap all thermal/conductivity ${swap_every} z ${n_slabs} swap ${swap_count}
+compute slabs all chunk/atom bin/1d z lower $(1.0/v_n_slabs:%.17g) units reduced nchunk once ids every
+fix profile all ave/chunk ${sample_steps} ${samples} ${window_steps} slabs temp norm sample ave one adof 3 cdof 0 file profile.dat format " %.16g"
+fix counter all ave/time ${window_steps} 1 ${window_steps} f_swap file counter.dat format " %.16g"
+run 0
+print "$(step:%.0f) $(f_swap:%.16g) $(lx:%.16g) $(ly:%.16g) $(lz:%.16g) $(zlo:%.16g)" file boundary.dat screen no
+run ${steps}
+unfix counter
+unfix profile
+uncompute slabs
+unfix swap
+unfix integrate
+include finish.in

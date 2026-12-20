@@ -1,0 +1,57 @@
+{
+ "coordinate_units": "reduced",
+ "fit_slabs": [
+  [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ ],
+ "max_branch_difference": 0.25,
+ "bootstrap_draws": 2000,
+ "bootstrap_seed": 20261118,
+ "segments": [
+  {
+   "directory": "../../../../proj-vitrimer-thermal-transport-polymer/data/raw/a2/LFD0.5-primary-2/rnemd-prod-1",
+   "accept_steps": [
+    3280000,
+    8280000
+   ]
+  },
+  {
+   "directory": "../../../../proj-vitrimer-thermal-transport-polymer/data/raw/a2/LFD0.5-primary-2/rnemd-prod-2",
+   "accept_steps": [
+    8280000,
+    13280000
+   ]
+  },
+  {
+   "directory": "../../../../proj-vitrimer-thermal-transport-polymer/data/raw/a2/LFD0.5-primary-2/rnemd-prod-3",
+   "accept_steps": [
+    13280000,
+    18280000
+   ]
+  },
+  {
+   "directory": "../../../../proj-vitrimer-thermal-transport-polymer/data/raw/a2/LFD0.5-primary-2/rnemd-prod-4",
+   "accept_steps": [
+    18280000,
+    23280000
+   ]
+  }
+ ],
+ "block_fs": 250000.0
+}

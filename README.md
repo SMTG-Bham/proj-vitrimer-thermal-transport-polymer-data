@@ -10,6 +10,8 @@ Simulation data for *A Cradle-to-Cradle Bio-Based Liquid Crystalline Epoxy Vitri
 | Fig. 5m, Fig. S14, Table S8 | [Conductivity along z](conductivity.csv) in W/(m K) with 95% bootstrap intervals. Fig. 5m uses the five primary runs. Fig. S14 and Table S8 add two lower-flux runs and one longer cell. The four stretched runs belong to §3.26.6. |
 | Fig. S11, Table S7 | [Cure outcomes](si/networks.csv), [first-frame ring coordinates](si/ring_coordinates.csv) for A1 and B1, and [ring order](si/ring_order.csv) every 2.5 ps. |
 | Fig. S13, §§3.26.5–6 | [Temperature profiles](si/temperature_profiles.csv) and [0.25 ns blocks](si/transport_blocks.csv). The bootstrap resamples flux and both gradients together (2,000 draws per run, seed 20261118). |
+| Fig. 5m, Figs. S13–S14, Table S8 | [Raw RNEMD output](raw/rnemd/) for the eight runs simulated on Phoenix: temperature profiles, exchanged energy, logs and input decks for each production segment, with each run's reduction recipe. |
+| All networks | [Cured and equilibrated structures](structures/vitrimer-key-structures-2026-12-14.tar.xz) of the six networks (A1–A3, B1–B2 and the double-length A_long cell) with atom identities, acceptance records and the PCFF force-field files. The low-flux runs reuse A1 and B1. |
 | Fig. S27, §3.26.8 | Exploratory [vibrational spectra](exploratory/vdos.csv) (THz⁻¹), [structural properties](exploratory/structure.csv) and [stacking energies](exploratory/stacking_energies.csv) (kcal/mol). |
 
 Length units use `A` for ångströms. Blank cells indicate quantities that do not apply or were not calculated. The spectra were normalized at 0.05 THz spacing and plotted at 0.1 THz spacing.

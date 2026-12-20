@@ -1,0 +1,27 @@
+variable steps index 5000000
+variable n_slabs index 20
+variable swap_count index 1
+variable sample_steps index 100
+variable samples index 100
+variable swap_every index 1000
+variable window_steps index 10000
+units real
+atom_style full
+boundary p p p
+read_restart state
+if "$(step:%.0f) != 18280000" then "quit 1"
+include settings.in
+timestep 0.5
+thermo 1000
+variable comx equal vcm(all,x)
+variable comy equal vcm(all,y)
+variable comz equal vcm(all,z)
+thermo_style custom step time temp etotal pe ke press density lx ly lz &
+    v_comx v_comy v_comz
+thermo_modify norm no format float %.16g
+run 0
+write_dump all custom start.dump id type q x y z vx vy vz fx fy fz &
+    modify sort id format float %.16g
+print "$(pe:%.16g)" file start.pe screen no
+write_data start.data nocoeff nofix
+include stage.in
