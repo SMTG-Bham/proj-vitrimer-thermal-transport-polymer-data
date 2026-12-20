@@ -1,0 +1,6 @@
+network,run_id,asset,sha256_xz,bytes_xz,sha256_uncompressed,bytes_uncompressed,phoenix_path
+A1,LFD0.75-primary-1,A1.isothermal.dump.xz,9883d34db885f48fa2619c8f42bf3e2c37065709e51403b45110ffca02f27e01,148001808,c38c1103f4cc929376ee2adff8fdfb86c7e712fa2e1dd97e518a2794530024ed,350765923,data/raw/a2/LFD0.75-primary-1/isothermal/isothermal.dump
+A2,LFD0.75-primary-2,A2.isothermal.dump.xz,a0ef3f41abab936515b197fe488052628d6f8f4eda92c1673716002ff94141bb,148116328,382929ced70441bd04a11c6b6183662f8882f803a8440beb49aa7c37acbd357e,350746646,data/raw/a2/LFD0.75-primary-2/isothermal/isothermal.dump
+A3,LFD0.75-primary-3,A3.isothermal.dump.xz,8e58cf7a18e7dde1dabbcefc3fabf8988fd7aae85bb2fd6016f1747a2f45229c,147926988,277a97947e67e064208c8ee417571fb083d01cd1ba86631fbc4d56a9caf7388b,350757198,data/raw/a2/LFD0.75-primary-3/isothermal/isothermal.dump
+B1,LFD0.5-primary-1,B1.isothermal.dump.xz,cd66d536d02a22e3da79f83dc82c252ec812ed867d4e58d6a8c85948d7dc64a6,148001232,bd6411274d792e658f63cf5ccd6ea2821514bf24ebffd72fcef2509ea85bb4a7,350738429,data/raw/a2/LFD0.5-primary-1/isothermal/isothermal.dump
+B2,LFD0.5-primary-2,B2.isothermal.dump.xz,976528747a390cc1cacdba568868decd1e8a2faf2979675a8c867dfc79e7b4a4,148119440,406d535109a56cf9993c76c2b280fd7c3a7f0e211ce72088dac01c1889bc41e6,350756667,data/raw/a2/LFD0.5-primary-2/isothermal/isothermal.dump

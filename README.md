@@ -8,6 +8,7 @@ Simulation data for *A Cradle-to-Cradle Bio-Based Liquid Crystalline Epoxy Vitri
 | --- | --- |
 | Fig. 5l, Fig. S12 | [Ring pairs within 6 Å](ring_pairs.csv) and [radial distributions](si/radial_distribution.csv). Fig. 5l uses the first and last bins of μ, the absolute cosine between ring normals. |
 | Fig. 5m, Fig. S14, Table S8 | [Conductivity along z](conductivity.csv) in W/(m K) with 95% bootstrap intervals. Fig. 5m uses the five primary runs. Fig. S14 and Table S8 add two lower-flux runs and one longer cell. The four stretched runs belong to §3.26.6. |
+| Fig. 5l, Figs. S11–S12, Table S7 | [Isothermal trajectories](trajectories/) of A1–A3 and B1–B2 (200 frames over 500 ps at 300 K), attached to a release with their checksums. |
 | Fig. S11, Table S7 | [Cure outcomes](si/networks.csv), [first-frame ring coordinates](si/ring_coordinates.csv) for A1 and B1, and [ring order](si/ring_order.csv) every 2.5 ps. |
 | Fig. S13, §§3.26.5–6 | [Temperature profiles](si/temperature_profiles.csv) and [0.25 ns blocks](si/transport_blocks.csv). The bootstrap resamples flux and both gradients together (2,000 draws per run, seed 20261118). |
 | Fig. 5m, Figs. S13–S14, Table S8 | [Raw RNEMD output](raw/rnemd/) for the eight runs simulated on Phoenix: temperature profiles, exchanged energy, logs and input decks for each production segment, with each run's reduction recipe. |

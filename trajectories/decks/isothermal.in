@@ -1,0 +1,8 @@
+fix bath all nvt temp ${target_K} ${target_K} ${tdamp}
+run ${settle_steps}
+dump rings all custom ${sample_steps} isothermal.dump id x y z
+dump_modify rings sort id format float %.16g
+run ${steps}
+undump rings
+unfix bath
+include finish.in
