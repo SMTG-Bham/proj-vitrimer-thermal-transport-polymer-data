@@ -1,0 +1,43 @@
+{
+ "coordinate_units": "reduced",
+ "fit_slabs": [
+  [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ ],
+ "max_branch_difference": 0.25,
+ "bootstrap_draws": 2000,
+ "bootstrap_seed": 20261118,
+ "segments": [
+  {
+   "directory": "rnemd-prod-1",
+   "accept_steps": [
+    3180000,
+    8180000
+   ]
+  },
+  {
+   "directory": "rnemd-prod-2",
+   "accept_steps": [
+    8180000,
+    13180000
+   ]
+  }
+ ],
+ "block_fs": 250000.0
+}

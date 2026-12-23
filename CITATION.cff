@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them using the metadata below."
+title: "Vitrimer thermal transport: simulation data"
+type: dataset
+authors:
+  - {family-names: Zhang, given-names: Bowen}
+  - {family-names: Qiang, given-names: Guorui}
+  - {family-names: Guo, given-names: Xifan}
+  - {family-names: Sun, given-names: Zhenzhen}
+  - {family-names: Song, given-names: Mingjie}
+  - {family-names: Han, given-names: Xiuxiu}
+  - {family-names: Slocombe, given-names: Louie}
+  - {family-names: Scanlon, given-names: David O.}
+  - {family-names: Sun, given-names: Zhuohua}
+repository: "https://github.com/SMTG-Bham/proj-vitrimer-thermal-transport-polymer-data"
+license: CC-BY-4.0
+date-released: 2026-12-23

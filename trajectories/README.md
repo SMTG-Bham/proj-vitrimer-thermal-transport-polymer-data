@@ -1,6 +1,6 @@
 # Isothermal trajectories
 
-The trajectories of the five primary networks used for the ring analyses (Fig. 5l, Figs. S11–S12, Table S7). They are
+The trajectories of the five networks used for the ring analyses (Figs. S11, S12 and S25, Table S4). They are
 too large for Git, so they are attached to the release [`isothermal-trajectories-2026-12-20`](https://github.com/SMTG-Bham/proj-vitrimer-thermal-transport-polymer-data/releases/tag/isothermal-trajectories-2026-12-20) as xz-compressed LAMMPS dumps
 (about 148 MB each, 351 MB uncompressed). [`SHA256SUMS`](SHA256SUMS) covers the release files, and
 [`files.csv`](files.csv) also gives the sha256 of each uncompressed dump, which the simulation repository's
