@@ -2,7 +2,7 @@
 
 Simulation data for *A Cradle-to-Cradle Bio-Based Liquid Crystalline Epoxy Vitrimer Integrating High Thermal Conductivity and Closed-Loop Recyclability* (Section 2.4 and Supporting Information Section 3.26). Figure and table numbers follow the revised manuscript of 23 December 2026.
 
-**A1–A3** are LFD0.75 (25 mol% LCE among epoxies). **B1–B4** are LFD0.5 (50 mol% LCE). B3 and B4 were added later to reduce the uncertainty in the mean conductivity. Their conductivity was calculated, but their aromatic packing was not analyzed. Each network has equal weight in its formulation mean: 0.233 ± 0.002 W/(m K) for LFD0.75 (n = 3) and 0.248 ± 0.017 W/(m K) for LFD0.5 (n = 4; mean ± SD across networks).
+**A1–A3** are LFD0.75 (25 mol% LCE among epoxies). **B1–B4** are LFD0.5 (50 mol% LCE). B3 and B4 were added later to reduce the uncertainty in the mean conductivity. Their aromatic packing was analyzed later, and their ring-normal order is in [si/networks.csv](si/networks.csv); the ring-pair, radial-distribution and trajectory files cover A1–A3 and B1–B2 only. Each network has equal weight in its formulation mean: 0.233 ± 0.002 W/(m K) for LFD0.75 (n = 3) and 0.248 ± 0.017 W/(m K) for LFD0.5 (n = 4; mean ± SD across networks).
 
 | Paper | Data |
 | --- | --- |
